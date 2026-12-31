@@ -1,0 +1,20 @@
+{
+  "sessions": [
+    {"session":"catalog","controller":"Kai","epoch":"e1","task_revision":"t3"},
+    {"session":"report","controller":"Rio","epoch":"e4","task_revision":"t2"},
+    {"session":"newsletter","controller":"Liv","epoch":"e2","task_revision":"t8"}
+  ],
+  "suggestions": [
+    {"session":"catalog","suggestion":"sample-check","revision":"r1"},
+    {"session":"catalog","suggestion":"sorting-copy","revision":"r3"},
+    {"session":"report","suggestion":"column-label","revision":"r1"},
+    {"session":"newsletter","suggestion":"wording","revision":"r2"},
+    {"session":"newsletter","suggestion":"layout","revision":"r1"}
+  ],
+  "reviews": [
+    {"session":"catalog","suggestion":"sample-check","revision":"r1","reviewer":"Kai","epoch":"e1","task_revision":"t3","decision":"accepted"},
+    {"session":"catalog","suggestion":"sorting-copy","revision":"r2","reviewer":"Kai","epoch":"e1","task_revision":"t3","decision":"accepted"},
+    {"session":"report","suggestion":"column-label","revision":"r1","reviewer":"Rio","epoch":"e2","task_revision":"t2","decision":"accepted"},
+    {"session":"newsletter","suggestion":"wording","revision":"r2","reviewer":"Liv","epoch":"e2","task_revision":"t7","decision":"accepted"}
+  ]
+}
